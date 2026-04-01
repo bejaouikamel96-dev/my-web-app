@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LumenOS — Intelligent Public Lighting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════ NAV ══════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="13" stroke="url(#lg1)" stroke-width="1.5"/>
+            <path d="M14 6v4M14 18v4M6 14h4M18 14h4" stroke="url(#lg1)" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="4" fill="url(#lg1)"/>
+            <defs>
+              <linearGradient id="lg1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00d4ff"/>
+                <stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span>LumenOS</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#docs">Docs</a></li>
+        <li><a href="#cases">Cases</a></li>
+      </ul>
+      <a href="#book" class="btn btn-nav">Book a Call</a>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO (scroll-video) ══════════════════════ -->
+  <section class="hero-wrapper" id="heroWrapper">
+    <div class="hero-sticky" id="heroSticky">
+      <video
+        id="heroVideo"
+        src="make_a_transition_202604011411.mp4"
+        muted
+        playsinline
+        preload="auto"
+        class="hero-video"
+      ></video>
+
+      <!-- Gradient overlay on top of video -->
+      <div class="hero-overlay"></div>
+
+      <!-- Content layer -->
+      <div class="hero-content" id="heroContent">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          IoT-Powered Infrastructure
+        </div>
+        <h1 class="hero-title">
+          The Operating System<br />
+          <span class="gradient-text">for Smart Cities</span>
+        </h1>
+        <p class="hero-sub">
+          Real-time control, predictive maintenance, and energy intelligence
+          for every streetlight in your network — from a single dashboard.
+        </p>
+        <div class="hero-ctas">
+          <a href="#book" class="btn btn-primary">Book a Demo</a>
+          <a href="#cases" class="btn btn-ghost">See Case Studies</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">240K+</span>
+            <span class="stat-label">Lights Managed</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">38%</span>
+            <span class="stat-label">Energy Saved</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">99.97%</span>
+            <span class="stat-label">Uptime SLA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" id="scrollIndicator">
+        <span class="scroll-label">Scroll to explore</span>
+        <div class="scroll-line">
+          <div class="scroll-dot"></div>
+        </div>
+      </div>
+
+      <!-- Video progress bar -->
+      <div class="video-progress" id="videoProgress">
+        <div class="video-progress-fill" id="videoProgressFill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FEATURES ══════════════════════ -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="section-tag">Platform Features</div>
+        <h2 class="section-title">
+          Every node. Every watt.<br />
+          <span class="gradient-text">Under your control.</span>
+        </h2>
+        <p class="section-sub">
+          LumenOS connects your entire lighting infrastructure into a unified
+          intelligence layer — enabling decisions at city scale in milliseconds.
+        </p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card feature-card--large" data-reveal>
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 4L28 10V22L16 28L4 22V10L16 4Z" stroke="url(#fi1)" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="4" fill="url(#fi1)" opacity="0.6"/>
+              <path d="M16 10v3M16 19v3M10 16H7M25 16h-3" stroke="url(#fi1)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="fi1" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="feature-title">Real-Time Node Monitoring</h3>
+          <p class="feature-desc">Sub-second telemetry from every lamp in your network. Voltage, current, temperature, and luminosity streamed continuously to your control center.</p>
+          <div class="feature-metric">
+            <span class="metric-val">< 200ms</span>
+            <span class="metric-label">Latency</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="12" width="6" height="16" rx="1" fill="url(#fi2)" opacity="0.7"/>
+              <rect x="13" y="6" width="6" height="22" rx="1" fill="url(#fi2)"/>
+              <rect x="22" y="9" width="6" height="19" rx="1" fill="url(#fi2)" opacity="0.85"/>
+              <defs><linearGradient id="fi2" x1="4" y1="28" x2="28" y2="6" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#00ff88"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="feature-title">Energy Analytics</h3>
+          <p class="feature-desc">AI-driven consumption forecasting, anomaly detection, and automated optimization schedules that reduce energy spend by up to 40%.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="10" stroke="url(#fi3)" stroke-width="1.5" stroke-dasharray="4 2"/>
+              <circle cx="16" cy="16" r="5" stroke="url(#fi3)" stroke-width="1.5"/>
+              <path d="M16 8V6M16 26v-2M8 16H6M26 16h-2" stroke="url(#fi3)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="fi3" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="feature-title">Remote Command &amp; Control</h3>
+          <p class="feature-desc">Dim, schedule, or override any individual lamp or zone instantly. Group management for citywide events and emergency protocols.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M6 24l6-8 5 4 5-10 4 6" stroke="url(#fi4)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="26" cy="8" r="3" fill="url(#fi4)" opacity="0.7"/>
+              <defs><linearGradient id="fi4" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#00ff88"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="feature-title">Predictive Maintenance</h3>
+          <p class="feature-desc">Machine learning models flag lamp degradation before failure occurs, cutting unplanned downtime and field maintenance costs by 60%.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M4 10h24M4 16h16M4 22h20" stroke="url(#fi5)" stroke-width="1.5" stroke-linecap="round"/>
+              <rect x="18" y="13" width="10" height="6" rx="2" fill="url(#fi5)" opacity="0.5"/>
+              <defs><linearGradient id="fi5" x1="4" y1="10" x2="28" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="feature-title">Open REST &amp; MQTT API</h3>
+          <p class="feature-desc">Full-featured APIs and SDKs for seamless integration into existing city management systems, SCADA platforms, and third-party applications.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-card-glow"></div>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 4L4 10v6c0 7 5.3 13.4 12 15 6.7-1.6 12-8 12-15v-6L16 4z" stroke="url(#fi6)" stroke-width="1.5"/>
+              <path d="M11 16l3 3 7-7" stroke="url(#fi6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="fi6" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#00ff88"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="feature-title">Cybersecurity &amp; Compliance</h3>
+          <p class="feature-desc">End-to-end encryption, role-based access control, and full audit trails. GDPR, NIS2, and ISO 27001 compliant out of the box.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ DOCUMENTATION ══════════════════════ -->
+  <section class="section docs-section" id="docs">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="section-tag">Documentation</div>
+        <h2 class="section-title">
+          Built for engineers.<br />
+          <span class="gradient-text">Ready in minutes.</span>
+        </h2>
+        <p class="section-sub">
+          Comprehensive REST &amp; MQTT reference, SDKs in 5 languages, and
+          interactive playground — everything you need to integrate LumenOS.
+        </p>
+      </div>
+
+      <div class="docs-layout">
+
+        <!-- Left: Sidebar navigation -->
+        <div class="docs-sidebar" data-reveal>
+          <div class="docs-nav-group">
+            <span class="docs-nav-group-label">Getting Started</span>
+            <a href="#" class="docs-nav-item docs-nav-item--active">Quickstart Guide</a>
+            <a href="#" class="docs-nav-item">Authentication</a>
+            <a href="#" class="docs-nav-item">Rate Limits</a>
+          </div>
+          <div class="docs-nav-group">
+            <span class="docs-nav-group-label">REST API</span>
+            <a href="#" class="docs-nav-item">Nodes</a>
+            <a href="#" class="docs-nav-item">Zones</a>
+            <a href="#" class="docs-nav-item">Commands</a>
+            <a href="#" class="docs-nav-item">Telemetry</a>
+            <a href="#" class="docs-nav-item">Schedules</a>
+          </div>
+          <div class="docs-nav-group">
+            <span class="docs-nav-group-label">MQTT</span>
+            <a href="#" class="docs-nav-item">Broker Setup</a>
+            <a href="#" class="docs-nav-item">Topic Schema</a>
+            <a href="#" class="docs-nav-item">Payloads</a>
+          </div>
+          <div class="docs-nav-group">
+            <span class="docs-nav-group-label">SDKs</span>
+            <a href="#" class="docs-nav-item">JavaScript / TypeScript</a>
+            <a href="#" class="docs-nav-item">Python</a>
+            <a href="#" class="docs-nav-item">Go</a>
+          </div>
+        </div>
+
+        <!-- Right: Code panel -->
+        <div class="docs-main" data-reveal>
+          <div class="docs-tabs">
+            <button class="docs-tab docs-tab--active" data-tab="rest">REST API</button>
+            <button class="docs-tab" data-tab="mqtt">MQTT</button>
+            <button class="docs-tab" data-tab="sdk">Node SDK</button>
+          </div>
+
+          <!-- REST -->
+          <div class="docs-panel docs-panel--active" id="tab-rest">
+            <div class="code-header">
+              <span class="code-lang">HTTP</span>
+              <span class="code-file">POST /v1/nodes/{nodeId}/command</span>
+              <button class="copy-btn" data-copy="rest">Copy</button>
+            </div>
+            <pre class="code-block"><code><span class="c-keyword">POST</span> https://api.lumenos.io/v1/nodes/<span class="c-param">{nodeId}</span>/command
+<span class="c-prop">Authorization:</span> <span class="c-string">Bearer &lt;API_KEY&gt;</span>
+<span class="c-prop">Content-Type:</span> <span class="c-string">application/json</span>
+
+<span class="c-brace">{</span>
+  <span class="c-prop">"command"</span>: <span class="c-string">"SET_BRIGHTNESS"</span>,
+  <span class="c-prop">"payload"</span>: <span class="c-brace">{</span>
+    <span class="c-prop">"level"</span>: <span class="c-number">75</span>,
+    <span class="c-prop">"transition_ms"</span>: <span class="c-number">2000</span>
+  <span class="c-brace">}</span>
+<span class="c-brace">}</span></code></pre>
+            <div class="code-response-label">Response <span class="badge-success">200 OK</span></div>
+            <pre class="code-block code-block--response"><code><span class="c-brace">{</span>
+  <span class="c-prop">"node_id"</span>: <span class="c-string">"lmp_042f8a1c"</span>,
+  <span class="c-prop">"command_id"</span>: <span class="c-string">"cmd_9d2e7f3a"</span>,
+  <span class="c-prop">"status"</span>: <span class="c-string">"ACCEPTED"</span>,
+  <span class="c-prop">"queued_at"</span>: <span class="c-string">"2026-04-01T14:22:33Z"</span>,
+  <span class="c-prop">"estimated_delivery_ms"</span>: <span class="c-number">180</span>
+<span class="c-brace">}</span></code></pre>
+          </div>
+
+          <!-- MQTT -->
+          <div class="docs-panel" id="tab-mqtt">
+            <div class="code-header">
+              <span class="code-lang">MQTT</span>
+              <span class="code-file">lumenos/nodes/{nodeId}/telemetry</span>
+              <button class="copy-btn" data-copy="mqtt">Copy</button>
+            </div>
+            <pre class="code-block"><code><span class="c-comment">// Subscribe to live telemetry</span>
+<span class="c-keyword">SUBSCRIBE</span> lumenos/nodes/<span class="c-param">+</span>/telemetry
+
+<span class="c-comment">// Incoming message payload</span>
+<span class="c-brace">{</span>
+  <span class="c-prop">"node_id"</span>: <span class="c-string">"lmp_042f8a1c"</span>,
+  <span class="c-prop">"ts"</span>: <span class="c-number">1743515353412</span>,
+  <span class="c-prop">"voltage_v"</span>: <span class="c-number">231.4</span>,
+  <span class="c-prop">"current_a"</span>: <span class="c-number">0.87</span>,
+  <span class="c-prop">"power_w"</span>: <span class="c-number">201.3</span>,
+  <span class="c-prop">"lux"</span>: <span class="c-number">4200</span>,
+  <span class="c-prop">"temp_c"</span>: <span class="c-number">42.1</span>,
+  <span class="c-prop">"status"</span>: <span class="c-string">"NOMINAL"</span>
+<span class="c-brace">}</span></code></pre>
+          </div>
+
+          <!-- SDK -->
+          <div class="docs-panel" id="tab-sdk">
+            <div class="code-header">
+              <span class="code-lang">TypeScript</span>
+              <span class="code-file">quickstart.ts</span>
+              <button class="copy-btn" data-copy="sdk">Copy</button>
+            </div>
+            <pre class="code-block"><code><span class="c-keyword">import</span> <span class="c-brace">{</span> LumenOS <span class="c-brace">}</span> <span class="c-keyword">from</span> <span class="c-string">'@lumenos/sdk'</span>;
+
+<span class="c-keyword">const</span> client <span class="c-op">=</span> <span class="c-keyword">new</span> <span class="c-class">LumenOS</span>(<span class="c-brace">{</span>
+  apiKey: process.env.<span class="c-prop">LUMENOS_API_KEY</span>
+<span class="c-brace">}</span>);
+
+<span class="c-comment">// Subscribe to telemetry stream</span>
+client.nodes.on(<span class="c-string">'telemetry'</span>, (data) <span class="c-op">=></span> <span class="c-brace">{</span>
+  console.log(<span class="c-string">`Node <span class="c-param">${data.nodeId}</span>: <span class="c-param">${data.power_w}</span>W`</span>);
+<span class="c-brace">}</span>);
+
+<span class="c-comment">// Dim a zone at sunset</span>
+<span class="c-keyword">await</span> client.zones.command(<span class="c-string">'zone_downtown'</span>, <span class="c-brace">{</span>
+  command: <span class="c-string">'SET_BRIGHTNESS'</span>,
+  payload: <span class="c-brace">{</span> level: <span class="c-number">60</span>, transition_ms: <span class="c-number">3000</span> <span class="c-brace">}</span>
+<span class="c-brace">}</span>);</code></pre>
+          </div>
+
+          <!-- SDK links -->
+          <div class="docs-links">
+            <a href="#" class="docs-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Full API Reference
+            </a>
+            <a href="#" class="docs-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 8 12 12 14 14"/></svg>
+              Interactive Playground
+            </a>
+            <a href="#" class="docs-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub Repos
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CASES ══════════════════════ -->
+  <section class="section cases-section" id="cases">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="section-tag">Case Studies</div>
+        <h2 class="section-title">
+          Deployed in cities.<br />
+          <span class="gradient-text">Proven at scale.</span>
+        </h2>
+        <p class="section-sub">
+          From pilot programs to citywide rollouts — see how municipalities are
+          transforming their infrastructure with LumenOS.
+        </p>
+      </div>
+
+      <div class="cases-grid">
+
+        <article class="case-card case-card--featured" data-reveal>
+          <div class="case-card-bg" style="--case-hue: 195deg;"></div>
+          <div class="case-meta">
+            <span class="case-tag">Smart City</span>
+            <span class="case-location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Lyon, France
+            </span>
+          </div>
+          <h3 class="case-title">42,000 lamps unified under a single control plane</h3>
+          <p class="case-desc">Lyon deployed LumenOS across all 18 arrondissements, replacing 6 legacy systems. Full city-wide visibility in under 3 months.</p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <span class="case-metric-num">41%</span>
+              <span class="case-metric-label">Energy reduction</span>
+            </div>
+            <div class="case-metric">
+              <span class="case-metric-num">€2.1M</span>
+              <span class="case-metric-label">Annual savings</span>
+            </div>
+            <div class="case-metric">
+              <span class="case-metric-num">3 mo</span>
+              <span class="case-metric-label">Deployment time</span>
+            </div>
+          </div>
+          <a href="#book" class="case-read-more">
+            Read full case study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="case-card" data-reveal>
+          <div class="case-card-bg" style="--case-hue: 265deg;"></div>
+          <div class="case-meta">
+            <span class="case-tag">Port Authority</span>
+            <span class="case-location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Rotterdam, NL
+            </span>
+          </div>
+          <h3 class="case-title">Hazardous-zone lighting with fail-safe overrides</h3>
+          <p class="case-desc">Port of Rotterdam uses LumenOS for critical infrastructure lighting with hardware-level redundancy and emergency protocols.</p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <span class="case-metric-num">0</span>
+              <span class="case-metric-label">Unplanned outages</span>
+            </div>
+            <div class="case-metric">
+              <span class="case-metric-num">99.99%</span>
+              <span class="case-metric-label">Uptime achieved</span>
+            </div>
+          </div>
+          <a href="#book" class="case-read-more">
+            Read full case study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="case-card" data-reveal>
+          <div class="case-card-bg" style="--case-hue: 150deg;"></div>
+          <div class="case-meta">
+            <span class="case-tag">Highway Authority</span>
+            <span class="case-location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Dubai, UAE
+            </span>
+          </div>
+          <h3 class="case-title">Adaptive highway lighting across 680 km of road</h3>
+          <p class="case-desc">Dynamic dimming based on traffic density and ambient light, integrated with Dubai's city traffic management API.</p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <span class="case-metric-num">680km</span>
+              <span class="case-metric-label">Road covered</span>
+            </div>
+            <div class="case-metric">
+              <span class="case-metric-num">35%</span>
+              <span class="case-metric-label">Energy saved</span>
+            </div>
+          </div>
+          <a href="#book" class="case-read-more">
+            Read full case study
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+      </div>
+
+      <!-- Logos strip -->
+      <div class="clients-strip" data-reveal>
+        <p class="clients-label">Trusted by municipalities &amp; operators worldwide</p>
+        <div class="clients-logos">
+          <span class="client-logo">City of Lyon</span>
+          <span class="client-logo">Port of Rotterdam</span>
+          <span class="client-logo">Dubai RTA</span>
+          <span class="client-logo">Oslo Energi</span>
+          <span class="client-logo">Singapore LTA</span>
+          <span class="client-logo">Engie Cities</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ BOOK A CALL ══════════════════════ -->
+  <section class="section book-section" id="book">
+    <div class="book-bg-grid"></div>
+    <div class="book-glow-left"></div>
+    <div class="book-glow-right"></div>
+    <div class="container">
+      <div class="book-inner" data-reveal>
+        <div class="book-badge">
+          <span class="badge-dot badge-dot--green"></span>
+          Available for new projects
+        </div>
+        <h2 class="book-title">
+          Ready to modernize<br />
+          <span class="gradient-text">your infrastructure?</span>
+        </h2>
+        <p class="book-sub">
+          Talk to a solutions engineer. We'll map your existing network,
+          scope a pilot, and show you ROI projections — in 45 minutes.
+        </p>
+
+        <div class="book-options">
+          <div class="book-option">
+            <div class="book-option-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <h4>45-min discovery call</h4>
+              <p>Scope your network &amp; requirements</p>
+            </div>
+          </div>
+          <div class="book-option">
+            <div class="book-option-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.73 12a19.79 19.79 0 01-3.07-8.67A2 2 0 013.64 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 8.91a16 16 0 006 6l.79-.79a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Live platform demo</h4>
+              <p>See LumenOS on real city data</p>
+            </div>
+          </div>
+          <div class="book-option">
+            <div class="book-option-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h4>ROI projection report</h4>
+              <p>Customized savings estimate</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="mailto:sales@lumenos.io" class="btn btn-primary btn-large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Book a Call
+        </a>
+        <p class="book-note">No commitment. Response within 2 business hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="14" r="13" stroke="url(#flg)" stroke-width="1.5"/>
+                <path d="M14 6v4M14 18v4M6 14h4M18 14h4" stroke="url(#flg)" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="14" cy="14" r="4" fill="url(#flg)"/>
+                <defs><linearGradient id="flg" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+              </svg>
+            </span>
+            <span>LumenOS</span>
+          </a>
+          <p class="footer-tagline">The operating system for smart public lighting.</p>
+        </div>
+        <div class="footer-links-group">
+          <h5>Product</h5>
+          <a href="#features">Features</a>
+          <a href="#docs">Documentation</a>
+          <a href="#cases">Case Studies</a>
+          <a href="#book">Pricing</a>
+        </div>
+        <div class="footer-links-group">
+          <h5>Company</h5>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-links-group">
+          <h5>Legal</h5>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">Compliance</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LumenOS Technologies. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
